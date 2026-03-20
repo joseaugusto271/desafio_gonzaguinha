@@ -1,0 +1,99 @@
+@import url('https://fonts.googleapis.com/css2?family=Amatic+SC:wght@400;700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Caveat:wght@400..700&display=swap');
+body {
+    background-image: radial-gradient(circle at top left, rgb(156, 231, 243), rgb(29, 130, 208));
+    background-attachment: fixed;
+}
+
+.navbar-brand {
+    font-weight: bold;
+    font-size: 60px;
+    font-family: Amatic SC;
+}
+.nav-item {
+    display: flex;
+    justify-content: center;
+}
+.nav-link {
+    text-align: center;
+    font-weight: bold;
+    font-size: 32px;
+    width: 100px;
+    border-radius: 15px;
+    font-family: Amatic SC;
+}
+.nav-link:hover {
+    background-color: rgb(202, 156, 70);
+}
+.main {
+    background-image: url(img/pexels-photo-35968173.jpeg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-attachment: fixed;
+    height: 100vh;
+    box-shadow: inset 0px -3px 15px rgba(0, 0, 0, 0.5);
+}
+.bio-image {
+    width: 350px;
+}
+.bio-content {
+    font-family: Caveat;
+}
+.bio-content>h2 {
+    font-size: 60px;
+    font-weight: bold;
+}
+.bio-content>p {
+    font-size: 28px;
+}
+.banner {
+    background-color: rgba(0, 0, 0, 0.65);
+    padding: 10px;
+    border-radius: 15px;
+}
+.banner h1 {
+    font-family: Amatic SC;
+    font-weight: bold; 
+    font-size: 100px;
+    color: white;
+}
+.banner p {
+    font-family: Amatic SC;
+    font-weight: bold; 
+    font-size: 30px;
+    max-width: 300px;
+    color: white;
+}
+.carousel{
+    height: 80vh;
+    background: linear-gradient(-175deg, rgb(252, 252, 93), rgb(255, 197, 89));
+    font-family: Amatic SC;
+}
+.badge {
+    font-size: 22px;
+}
+.frase-musica {
+    font-size: 60px;
+}
+.letra {
+    font-family: Amatic SC;
+    font-weight: bold;
+    background-color: rgb(255, 255, 182);
+    border-radius: 20px;
+    padding: 35px;
+    max-width: 850px;
+    box-shadow: 3px 3px 15px rgba(0, 0, 0, 0.2);
+}
+.letra>h1 {
+    font-size: 105px;
+    text-align: center;
+}
+.letra p {
+    font-size: 42px;
+    margin-top: 30px;
+    margin-bottom: 30px;
+}
+.btn-letra {
+    font-size: 24px;
+    font-weight: bold;
+}
